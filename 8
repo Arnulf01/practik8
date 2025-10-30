@@ -1,0 +1,183 @@
+#include <iostream>
+
+int main() {
+	setlocale(LC_ALL, "RU");
+	using namespace std;
+
+	cout << "[1] русские слова" << endl << "[2] англиские слова" << endl << endl << "[3] выйти" << endl;
+	
+	int num1;
+	cin >> num1;
+
+	switch (num1) {
+	// русский
+	case 1: {
+		cout << "1 арбуз" << endl << "2 дыня" << endl;
+		cout << "3 сыр" << endl << "4 овощи" << endl;
+		cout << "5 книга" << endl << "6 капуста" << endl;
+		cout << "7 машина" << endl << "8 картошка" << endl;
+		cout << "9 ведро" << endl << "10 лук" << endl;
+		cout << "11 дорога" << endl << "12 банан" << endl;
+		cout << "13 дом" << endl << "14 фрукты" << endl;
+		cout << "15 яблоко" << endl;
+		cout << "выберете № слова: ";
+		int rus;
+		cin >> rus;
+		switch (rus) {
+		case 1: {
+			cout << "арбуз -> watermelon";
+			break;
+		}
+		case 2: {
+			cout << "дыня -> melon";
+			break;
+		}
+		case 3: {
+			cout << "сыр -> cheese";
+			break;
+		}
+		case 4: {
+			cout << "тетрадь -> copybook";
+			break;
+		}
+		case 5: {
+			cout << "книга -> book";
+			break;
+		}
+		case 6: {
+			cout << "капуста -> cabbage";
+			break;
+		}
+		case 7: {
+			cout << "машина -> car";
+			break;
+		}
+		case 8: {
+			cout << "картошка -> potato";
+			break;
+		}
+		case 9: {
+			cout << "ведро -> bucket";
+			break;
+		}
+		case 10: {
+			cout << "лук -> onion";
+			break;
+		}
+		case 11: {
+			cout << "дарога -> road";
+			break;
+		}
+		case 12: {
+			cout << "банан -> banana";
+			break;
+		}
+		case 13: {
+			cout << "дом -> house";
+			break;
+		}
+		case 14: {
+			cout << "фрукты -> fruits";
+			break;
+		}
+		case 15: {
+			cout << "яблоко -> apple";
+			break;
+		}
+		default:
+			cout << "не тот номер";
+			break;
+		}
+		break;
+	}
+	// английский 
+	case 2: {
+		cout << "1 end" << endl << "2 mine" << endl;
+		cout << "3 craft" << endl << "4 cat" << endl;
+		cout << "5 map" << endl << "6 recipe" << endl;
+		cout << "7 dog" << endl << "8 tree" << endl;
+		cout << "9 ore" << endl << "10 diamond" << endl;
+		cout << "11 iron" << endl << "12 red" << endl;
+		cout << "13 stone" << endl << "14 quartz" << endl;
+		cout << "15 oak" << endl;
+		cout << "выберете № слова: ";
+		int ang;
+		cin >> ang;
+		switch (ang) {
+		case 1: {
+			cout << "end -> конц";
+			break;
+		}
+		case 2: {
+			cout << "mine -> мой";
+			break;
+		}
+		case 3: {
+			cout << "craft -> ремесло";
+			break;
+		}
+		case 4: {
+			cout << "cat -> кот";
+			break;
+		}
+		case 5: {
+			cout << "map -> карта";
+			break;
+		}
+		case 6: {
+			cout << "recipe -> рецепт";
+			break;
+		}
+		case 7: {
+			cout << "dog -> собака";
+			break;
+		}
+		case 8: {
+			cout << "tree -> дерево";
+			break;
+		}
+		case 9: {
+			cout << "ore -> руда";
+			break;
+		}
+		case 10: {
+			cout << "diamond -> алмаз";
+			break;
+		}
+		case 11: {
+			cout << "iron -> железо";
+			break;
+		}
+		case 12: {
+			cout << "red -> красный";
+			break;
+		}
+		case 13: {
+			cout << "stone -> камень";
+			break;
+		}
+		case 14: {
+			cout << "quartz -> кварц";
+			break;
+		}
+		case 15: {
+			cout << "oak -> дуб";
+			break;
+		}
+		default:
+			cout << "не тот номер";
+			break;
+		}
+		break;
+	}
+	case 3: {
+		return 0;
+	}
+	default:
+		cout << "не тот номер";
+	}
+
+
+
+	return 0;
+}
